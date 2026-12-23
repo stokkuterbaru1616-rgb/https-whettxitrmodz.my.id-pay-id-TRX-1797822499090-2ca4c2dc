@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="steel" data-default-theme="steel">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pembayaran · WHETTXITR OFC</title>
+  <meta name="description" content="Key cheat game, lisensi instan, dan berbagai produk digital gaming premium dengan harga terjangkau dan proses otomatis 24/7.">
+  <meta name="theme-color" content="#080810">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root,
+    :root[data-theme="steel"] {
+      --bg: #070711;
+      --bg-subtle: #0e0f1c;
+      --bg-elevated: #141628;
+      --bg-glass: rgba(8, 9, 18, 0.92);
+      --fg: #f4f6ff;
+      --fg-muted: #9aa7c7;
+      --fg-faint: #6f7c9b;
+      --border: rgba(0, 229, 255, 0.16);
+      --border-strong: rgba(0, 229, 255, 0.36);
+      --brand: #00e5ff;
+      --brand-2: #00a8ff;
+      --accent: #00e5ff;
+      --grad: linear-gradient(135deg, #00f5ff 0%, #00c8ff 55%, #0095ff 100%);
+      --grad-soft: rgba(0, 229, 255, 0.12);
+      --success: #34d399;
+      --danger: #fb7185;
+      --warn: #fbbf24;
+      --radius: 12px;
+      --radius-lg: 18px;
+      --nav-h: 64px;
+      --maxw: 1140px;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --display: 'Space Grotesk', 'Inter', sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Subtle cyan/purple ambient backdrop */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(600px 360px at 85% -60px, rgba(0, 229, 255, 0.14), transparent 70%),
+        radial-gradient(500px 360px at 5% 15%, rgba(124, 92, 255, 0.10), transparent 70%),
+        linear-gradient(180deg, #070711 0%, #0b0c18 100%);
+    }
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 90% 65% at 50% 0%, black 0%, transparent 80%);
+      -webkit-mask-image: radial-gradient(ellipse 90% 65% at 50% 0%, black 0%, transparent 80%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { font-family: inherit; cursor: pointer; }
+    .mono { font-family: var(--mono); }
+    .muted { color: var(--fg-muted); }
+
+    /* ── Navbar ── */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--nav-h);
+      background: rgba(7, 7, 17, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.18);
+    }
+    .nav-in {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      height: 100%;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -0.02em;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+    .nav-logo img {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      flex-shrink: 0;
+    }
+    .nav-logo span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 4px;
+      margin-left: 12px;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--fg-muted);
+      padding: 7px 12px;
+      border-radius: 8px;
+      transition: color .18s, background .18s;
+    }
+    .nav-links a:hover {
+      color: var(--brand);
+      background: rgba(0, 229, 255, 0.08);
+    }
+    .nav-right {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: transform .12s ease, filter .18s ease, border-color .18s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-sm { height: 34px; padding: 0 13px; font-size: 12.5px; border-radius: 15px; }
+    .btn-lg { height: 46px; padding: 0 20px; font-size: 14px; border-radius: 12px; }
+    .btn-primary {
+      background: var(--grad);
+      color: #031014;
+      border: 1px solid rgba(0, 229, 255, 0.55);
+      box-shadow: 0 6px 20px -8px rgba(0, 229, 255, 0.65);
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-ghost {
+      background: linear-gradient(145deg, #171931, #0f1020);
+      color: var(--fg);
+      border: 1px solid rgba(0, 229, 255, 0.24);
+    }
+    .btn-ghost:hover { border-color: rgba(0, 229, 255, 0.5); }
+
+    /* Reseller button — NO GLOW */
+    .nav-reseller {
+      height: 34px;
+      padding: 0 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #00e5ff;
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.48);
+      box-shadow: none !important;
+      animation: none !important;
+      filter: none !important;
+      text-shadow: none !important;
+    }
+    .nav-reseller:hover {
+      background: rgba(0, 229, 255, 0.16);
+      box-shadow: none !important;
+    }
+
+    .nav-burger {
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(0, 229, 255, 0.24);
+      border-radius: 10px;
+      background: #101222;
+      color: var(--fg);
+      flex-shrink: 0;
+    }
+    .nav-burger svg { width: 18px; height: 18px; stroke: currentColor; }
+
+    @media (min-width: 960px) {
+      .nav-links { display: flex; }
+      .nav-burger { display: none; }
+    }
+
+    /* ── Drawer ── */
+    .drawer { position: fixed; inset: 0; z-index: 80; visibility: hidden; transition: visibility .25s; }
+    .drawer.open { visibility: visible; }
+    .drawer-scrim {
+      position: absolute; inset: 0;
+      background: rgba(3, 4, 12, 0.72);
+      backdrop-filter: blur(6px);
+      opacity: 0; transition: opacity .25s;
+    }
+    .drawer.open .drawer-scrim { opacity: 1; }
+    .drawer-panel {
+      position: absolute; top: 0; right: 0; height: 100%;
+      width: 290px; max-width: 86vw;
+      background: #0d0e1a;
+      border-left: 1px solid rgba(0, 229, 255, 0.22);
+      transform: translateX(100%);
+      transition: transform .28s cubic-bezier(.16, 1, .3, 1);
+      padding: 18px 16px;
+      display: flex; flex-direction: column; gap: 10px;
+      overflow-y: auto;
+    }
+    .drawer.open .drawer-panel { transform: translateX(0); }
+    .drawer-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .drawer-x {
+      width: 34px; height: 34px; border-radius: 9px;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: transparent; color: var(--fg);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .drawer-nav { display: flex; flex-direction: column; gap: 4px; }
+    .drawer-item {
+      display: flex; align-items: center; gap: 12px;
+      padding: 11px 12px; border-radius: 10px;
+      font-size: 14px; font-weight: 500; color: var(--fg);
+    }
+    .drawer-item:hover { background: rgba(0, 229, 255, 0.08); }
+    .drawer-item.is-reseller { color: #34d399; font-weight: 600; }
+
+    /* ── Main Receipt Wrapper ── */
+    .wrap {
+      max-width: 460px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+    }
+
+    /* ── Receipt Card (.rv) ── */
+    .rv {
+      background: linear-gradient(165deg, #161830 0%, #0e101f 100%);
+      border: 1px solid #353e70;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.92), 0 0 0 1px rgba(0, 229, 255, 0.06);
+      text-align: left;
+    }
+
+    /* Header */
+    .rv-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 16px 16px;
+      background: linear-gradient(120deg, rgba(0, 229, 255, 0.12), rgba(124, 92, 255, 0.04));
+      border-bottom: 1px dashed rgba(0, 229, 255, 0.36);
+    }
+    .rv-head-l {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .rv-oic {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--grad);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #031014;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px -6px rgba(0, 229, 255, 0.8);
+    }
+    .rv-order-t {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #67e8f9;
+      line-height: 1.2;
+    }
+    .rv-order-id {
+      font-size: 11.5px;
+      font-family: var(--mono);
+      color: #f4f6ff;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      user-select: all;
+    }
+    .rv-pay-wrap {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .rv-pay {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      width: 100%;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #67e8f9;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.44);
+      border-radius: 999px;
+      padding: 3px 11px 3px 18px;
+      text-transform: uppercase;
+      text-align: right;
+    }
+    .rv-total {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 14.5px;
+      color: #67e8f9;
+      margin-top: 5px;
+      white-space: nowrap;
+    }
+
+    /* Info Rows */
+    .rv-rows {
+      padding: 8px 16px;
+    }
+    .rv-erow {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(169, 190, 206, 0.15);
+      font-size: 12.5px;
+    }
+    .rv-erow:last-child { border-bottom: none; }
+    .rv-erow .k { color: #9aabc9; flex-shrink: 0; }
+    .rv-erow .v { font-weight: 600; text-align: right; word-break: break-all; color: #f4f6ff; }
+
+    /* Sections */
+    .rv-sec {
+      padding: 15px 16px;
+      border-top: 1px dashed rgba(0, 229, 255, 0.30);
+      background: rgba(8, 12, 22, 0.35);
+    }
+    .rv-sec-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: #67e8f9;
+      margin-bottom: 11px;
+    }
+    .rv-sec-title svg {
+      width: 16px;
+      height: 16px;
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+
+    /* Product Box */
+    .rv-prod {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #1a1d38;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      border-radius: 13px;
+      padding: 11px 12px;
+    }
+    .rv-prod-ic {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: rgba(0, 229, 255, 0.14);
+      border: 1px solid rgba(0, 229, 255, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #67e8f9;
+      flex-shrink: 0;
+    }
+    .rv-prod-name {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .rv-prod-var {
+      display: inline-flex;
+      align-items: center;
+      height: 21px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(124, 92, 255, 0.16);
+      color: #b49aff;
+      border: 1px solid rgba(124, 92, 255, 0.42);
+    }
+
+    /* Key Box */
+    .kv-row {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 12px;
+      background: linear-gradient(100deg, rgba(0, 229, 255, 0.09), rgba(124, 92, 255, 0.03));
+      border: 1px solid rgba(0, 229, 255, 0.30);
+      border-left: 3px solid var(--brand);
+      border-radius: 11px;
+      margin-bottom: 9px;
+    }
+    .kv-ic {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(0, 229, 255, 0.14);
+      color: #67e8f9;
+      border: 1px solid rgba(0, 229, 255, 0.30);
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .kv-txt { min-width: 0; flex: 1; }
+    .kv-k {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #67e8f9;
+      margin-bottom: 2px;
+    }
+    .kv-v {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      user-select: all;
+      word-break: break-all;
+      line-height: 1.4;
+    }
+    .kv-copy {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      background: var(--grad);
+      color: #031014;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform .12s ease, filter .15s ease;
+    }
+    .kv-copy:active { transform: scale(0.92); }
+    .kv-copy:hover { filter: brightness(1.08); }
+
+    .btn-copy-all {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      height: 41px;
+      border-radius: 11px;
+      border: 1px solid rgba(0, 229, 255, 0.5);
+      background: var(--grad);
+      color: #031014;
+      font-size: 13px;
+      font-weight: 700;
+      transition: transform .12s ease, filter .15s ease;
+    }
+    .btn-copy-all:active { transform: scale(0.98); }
+    .btn-copy-all:hover { filter: brightness(1.08); }
+
+    /* Download Card */
+    .dl-card {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 42px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: linear-gradient(100deg, #1b1d3a, #121327);
+      border: 1px solid rgba(124, 92, 255, 0.36);
+      color: #f4f6ff;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: border-color .2s, transform .15s;
+    }
+    .dl-card:hover {
+      border-color: var(--brand);
+      transform: translateY(-1px);
+    }
+
+    /* Notes Box */
+    .note-box {
+      font-size: 12px;
+      color: #fde68a;
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px dashed rgba(251, 191, 36, 0.36);
+      border-radius: 12px;
+      padding: 12px 13px;
+      line-height: 1.65;
+      word-break: break-word;
+    }
+
+    /* Tutorial Section */
+    .rv-tut-desc {
+      color: #9aa7c7;
+      font-size: 11.5px;
+      margin: 0 0 10px;
+      line-height: 1.5;
+    }
+    .rv-tut-video {
+      overflow: hidden;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      border-radius: 13px;
+      background: #05060e;
+    }
+    .rv-tut-video img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Bottom Actions */
+    .rv-actions {
+      display: flex;
+      gap: 10px;
+      padding: 16px 16px;
+      border-top: 1px dashed rgba(0, 229, 255, 0.30);
+    }
+    .rv-foot {
+      padding: 0 16px 16px;
+      text-align: center;
+    }
+    .rv-foot a {
+      font-size: 12px;
+      color: #a78bfa;
+      border-bottom: 1px dotted rgba(167, 139, 250, 0.45);
+      padding-bottom: 1px;
+    }
+    .rv-foot a:hover { color: var(--brand); }
+    .rv-foot-note {
+      font-size: 9.5px;
+      color: #6f7c9b;
+      margin-top: 8px;
+      font-family: var(--mono);
+      letter-spacing: 0.04em;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      border-top: 1px solid rgba(0, 229, 255, 0.14);
+      margin-top: 32px;
+      padding: 36px 0 0;
+    }
+    .footer-in {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 700;
+      font-family: var(--display);
+    }
+    .footer-brand img {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+    }
+    .footer-links { display: flex; gap: 36px; flex-wrap: wrap; }
+    .footer-col { display: flex; flex-direction: column; gap: 8px; }
+    .footer-col b {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-family: var(--mono);
+      color: var(--brand);
+    }
+    .footer-col a { font-size: 13px; color: var(--fg-muted); }
+    .footer-col a:hover { color: var(--fg); }
+    .footer-base {
+      max-width: var(--maxw);
+      margin: 28px auto 0;
+      padding: 16px 20px 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 12px;
+      color: var(--fg-faint);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 70;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: #fff;
+      box-shadow: 0 10px 28px -8px rgba(37, 211, 102, 0.55);
+      transition: transform .2s ease;
+    }
+    .wa-float:hover { transform: scale(1.08); }
+    .wa-float svg { width: 26px; height: 26px; fill: #fff; }
+
+    /* Toast */
+    .toast-host {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      pointer-events: none;
+    }
+    .toast {
+      background: #141628;
+      color: #f4f6ff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all .25s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a href="https://whettxitrmodz.my.id/" class="nav-logo">
+      <img src="https://whettxitrmodz.my.id/cdn/d148e27d41558535.png" alt="WHETTXITR OFC">
+      <span>WHETTXITR OFC</span>
+    </a>
+    <div class="nav-links">
+      <a href="https://whettxitrmodz.my.id/">Beranda</a>
+      <a href="https://whettxitrmodz.my.id/katalog">Produk</a>
+      <a href="https://whettxitrmodz.my.id/track">Lacak</a>
+      <a href="https://whettxitrmodz.my.id/chat">Chat</a>
+      <a href="https://whettxitrmodz.my.id/docs">Dokumentasi</a>
+    </div>
+    <div class="nav-right">
+      <a href="https://whettxitrmodz.my.id/reseller" class="btn btn-sm nav-reseller" id="navResellerBtn">Reseller</a>
+      <a href="https://whettxitrmodz.my.id/login" class="btn btn-primary btn-sm" id="navAuthBtn">Masuk</a>
+      <button class="nav-burger" id="burger" aria-label="Buka menu" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="drawer" id="drawer">
+  <div class="drawer-scrim" data-close></div>
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <span class="nav-logo">
+        <img src="https://whettxitrmodz.my.id/cdn/d148e27d41558535.png" alt="">
+        <span>WHETTXITR OFC</span>
+      </span>
+      <button class="drawer-x" data-close type="button" aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="drawer-nav">
+      <a href="https://whettxitrmodz.my.id/" class="drawer-item">Beranda</a>
+      <a href="https://whettxitrmodz.my.id/katalog" class="drawer-item">Produk</a>
+      <a href="https://whettxitrmodz.my.id/track" class="drawer-item">Lacak</a>
+      <a href="https://whettxitrmodz.my.id/chat" class="drawer-item">Chat</a>
+      <a href="https://whettxitrmodz.my.id/docs" class="drawer-item">Dokumentasi</a>
+      <a href="https://whettxitrmodz.my.id/reseller" class="drawer-item is-reseller">Dashboard Reseller</a>
+      <a href="https://whettxitrmodz.my.id/login" class="drawer-item">Masuk / Akun</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="resultView">
+    <div class="rv">
+      <!-- Header -->
+      <div class="rv-head">
+        <div class="rv-head-l">
+          <div class="rv-oic">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2V2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+          </div>
+          <div style="min-width:0">
+            <div class="rv-order-t">Order</div>
+            <div class="rv-order-id" id="rvOrderId">TRX-1797833499090-2ca4c2dc</div>
+          </div>
+        </div>
+        <div class="rv-pay-wrap">
+          <div class="rv-pay" id="rvPayTop">QRIS</div>
+          <div class="rv-total" id="rvTotalTop">Rp15.805</div>
+        </div>
+      </div>
+
+      <!-- Detail Rows -->
+      <div class="rv-rows">
+        <div class="rv-erow"><span class="k">ID</span><span class="v mono" id="rvId">TRX-1797833499090-2ca4c2dc</span></div>
+        <div class="rv-erow"><span class="k">Payment</span><span class="v" id="rvPayMethod">QRIS</span></div>
+        <div class="rv-erow"><span class="k">Total</span><span class="v" id="rvTotal">Rp15.805</span></div>
+        <div class="rv-erow"><span class="k">Tanggal</span><span class="v" id="rvDate">23 Desember 2026 pukul 15.18</span></div>
+      </div>
+
+      <!-- Produk -->
+      <section class="rv-sec">
+        <div class="rv-sec-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 2 7v10l10 5 10-5V7L12 2z"/><path d="M2 7l10 5 10-5M12 12v10"/></svg>
+          <span>Produk</span>
+        </div>
+        <div class="rv-prod">
+          <div class="rv-prod-ic">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2 2 7v10l10 5 10-5V7L12 2z"/><path d="M2 7l10 5 10-5M12 12v10"/></svg>
+          </div>
+          <div style="min-width:0">
+            <div class="rv-prod-name" id="rvProdName">WHETTXITR EXTERNAL ROOT</div>
+            <div class="rv-prod-var mono" id="rvProdVar">1 DAY</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key -->
+      <section class="rv-sec">
+        <div class="rv-sec-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span>Key</span>
+        </div>
+        <div class="kv-row">
+          <div class="kv-ic">K</div>
+          <div class="kv-txt">
+            <div class="kv-k">KEY</div>
+            <div class="kv-v" id="keyValue">WHETTXITR-24-szMeH</div>
+          </div>
+          <button class="kv-copy" type="button" data-copy-key aria-label="Salin key">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+          </button>
+        </div>
+        <button class="btn-copy-all" type="button" data-copy-key>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+          <span>Salin Key</span>
+        </button>
+      </section>
+
+      <!-- Link Download -->
+      <section class="rv-sec">
+        <div class="rv-sec-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span>Link Tambahan</span>
+        </div>
+        <a href="#" class="dl-card" aria-label="Download 1 DAY" onclick="event.preventDefault(); toast('Link download siap digunakan');">
+          <span>Download 1 DAY</span>
+        </a>
+      </section>
+
+      <!-- Catatan & Petunjuk -->
+      <section class="rv-sec">
+        <div class="rv-sec-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <span>Catatan &amp; Petunjuk</span>
+        </div>
+        <div class="note-box">
+          🎮 Game: PUBG Mobile<br>
+          ⌛ Masa aktif: 1 Day<br>
+          📱 Maks. device: 1<br><br>
+          📌 Cara pakai:<br>
+          1. Buka aplikasi/mod sesuai produk yang kamu beli.<br>
+          2. Masukkan key di atas untuk aktivasi.<br>
+          3. Jangan bagikan key ke siapa pun — 1 key 1 device.<br>
+          🙏 Terima kasih — simpan key ini baik-baik.
+        </div>
+      </section>
+
+      <!-- Tutorial Penggunaan -->
+      <section class="rv-sec">
+        <div class="rv-sec-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <span>Tutorial Penggunaan</span>
+        </div>
+        <div class="rv-tut-desc">Jika belum paham, silakan tonton video tutorial ini.</div>
+        <div class="rv-tut-video">
+          <img alt="Tutorial Penggunaan" src="https://whettxitrmodz.my.id/cdn/d148e27d41558535.png">
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <div class="rv-actions">
+        <a href="https://whettxitrmodz.my.id/" class="btn btn-primary btn-lg" style="flex:1.1">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+          <span>Shop</span>
+        </a>
+        <a href="https://whettxitrmodz.my.id/track" class="btn btn-ghost btn-lg" style="flex:1">Lacak Pesanan</a>
+      </div>
+
+      <div class="rv-foot">
+        <a href="https://wa.me/6288802575347" target="_blank" rel="noopener">Butuh bantuan? Hubungi CS</a>
+        <div class="rv-foot-note">SIMPAN ID ORDER · BUKTI PEMBELIANMU</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <div style="max-width:290px">
+      <div class="footer-brand">
+        <img src="https://whettxitrmodz.my.id/cdn/d148e27d41558535.png" alt="WHETTXITR OFC">
+        <span>WHETTXITR OFC</span>
+      </div>
+      <p class="muted" style="font-size:12.5px;margin:12px 0 14px;line-height:1.6">Key cheat game, lisensi instan, dan berbagai produk digital gaming premium dengan harga terjangkau dan proses otomatis 24/7.</p>
+      <a href="https://wa.me/6288802575347" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Hubungi Kami</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <b>Toko</b>
+        <a href="https://whettxitrmodz.my.id/">Beranda</a>
+        <a href="https://whettxitrmodz.my.id/katalog">Katalog Produk</a>
+        <a href="https://whettxitrmodz.my.id/track">Lacak Pesanan</a>
+      </div>
+      <div class="footer-col">
+        <b>Bantuan</b>
+        <a href="https://whettxitrmodz.my.id/chat">Live Chat</a>
+        <a href="https://wa.me/6288802575347" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; 2026 WHETTXITR OFC.</span>
+    <span class="mono">Secure Payment · Auto Delivery 24/7</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/6288802575347" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<div class="toast-host" id="toastHost"></div>
+
+<script>
+  (function () {
+    'use strict';
+
+    const accessKey = 'WHETTXITR-24-szMeH';
+
+    window.toast = function (msg) {
+      const h = document.getElementById('toastHost');
+      if (!h) return;
+      const el = document.createElement('div');
+      el.className = 'toast';
+      el.textContent = msg;
+      h.appendChild(el);
+      requestAnimationFrame(() => el.classList.add('show'));
+      setTimeout(() => {
+        el.classList.remove('show');
+        setTimeout(() => el.remove(), 280);
+      }, 2400);
+    };
+
+    function fallbackCopy(value) {
+      const field = document.createElement('textarea');
+      field.value = value;
+      field.setAttribute('readonly', '');
+      field.style.position = 'fixed';
+      field.style.opacity = '0';
+      document.body.appendChild(field);
+      field.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      field.remove();
+    }
+
+    function copyKey() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(accessKey)
+          .then(() => window.toast('Key berhasil disalin'))
+          .catch(() => {
+            fallbackCopy(accessKey);
+            window.toast('Key disalin');
+          });
+      } else {
+        fallbackCopy(accessKey);
+        window.toast('Key disalin');
+      }
+    }
+
+    document.querySelectorAll('[data-copy-key]').forEach((btn) => {
+      btn.addEventListener('click', copyKey);
+    });
+
+    // Mobile drawer
+    const drawer = document.getElementById('drawer');
+    const burger = document.getElementById('burger');
+    if (drawer && burger) {
+      burger.addEventListener('click', () => drawer.classList.add('open'));
+      drawer.querySelectorAll('[data-close]').forEach((el) => {
+        el.addEventListener('click', () => drawer.classList.remove('open'));
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') drawer.classList.remove('open');
+      });
+    }
+  })();
+</script>
+</body>
+</html>
